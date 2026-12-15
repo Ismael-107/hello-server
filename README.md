@@ -85,7 +85,3 @@ Cuando escribimos la dirección en el navegador o con `curl`, pasa esto:
 5. El navegador o `curl` recibe ese texto y lo muestra.
 
 Así, el servidor y el cliente se entienden aunque estén escritos en lenguajes diferentes.
-
----
-
-**No se entregan:** carpeta `target/`, archivos de IntelliJ (`.idea/`), capturas de pantalla completas ni el repositorio compartido original.
